@@ -1,0 +1,20 @@
+BLUESTOCK FINTECH - MUTUAL FUND ANALYTICS CAPSTONE
+DAY 1: DATA QUALITY REPORT (TASK 7)
+--------------------------------------------------
+Validation Run Date: 2026-07-25
+
+1. Scope of Validation:
+   - Dimension/Master Dataset: 01_fund_master.csv (40 Rows)
+   - Fact/History Dataset: 02_nav_history.csv (46000 Rows)
+
+2. Scheme Code Counts:
+   - Unique AMFI codes in Master File: 40
+   - Unique AMFI codes in History File: 40
+
+3. Referential Integrity Check (Pandas Merge/Join):
+   - Method: Left Join from Fund Master to NAV History on 'amfi_code'
+   - Number of Master Scheme Codes missing in NAV History: 0
+
+4. Validation Status: PASS
+   - Every AMFI scheme code present in the Fund Master successfully exists in the NAV History dataset.
+   - Referential integrity is fully maintained.
